@@ -1,5 +1,5 @@
 import React, { useState } from "react";
-import "../styles/DjLists.css";
+import "../styles/djlists.css";
 import Dj1 from "../assets/images/Dj.jpg";
 import Dj2 from "../assets/images/Dj2.jpg";
 import Dj3 from "../assets/images/Dj3.jpg";
