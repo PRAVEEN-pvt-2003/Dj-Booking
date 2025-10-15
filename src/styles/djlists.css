@@ -1,0 +1,237 @@
+/* ===== Section ===== */
+.dj-lists-section {
+  padding: 80px 20px;
+  background: linear-gradient(135deg, #0f172a, #0e0d21, #3b0764);
+  text-align: center;
+  font-family: 'Poppins', sans-serif;
+  width: 96.4vw;
+}
+
+.dj-section-title {
+  font-size: 2.8rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+  color: #1e40af;
+}
+
+.dj-section-subtitle {
+  font-size: 1rem;
+  color: #6b7280;
+  margin-bottom: 50px;
+  max-width: 650px;
+  margin-left: auto;
+  margin-right: auto;
+  line-height: 1.6;
+}
+
+/* ===== Filter ===== */
+.dj-filter-wrapper {
+  margin-bottom: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  font-size: 0.95rem;
+  color: #71757c;
+}
+
+.dj-filter-wrapper select {
+  padding: 8px 14px;
+  font-size: 0.95rem;
+  border-radius: 10px;
+  border: 1px solid #d1d5db;
+  background-color: #151330;
+  color: #fff;
+  transition: all 0.3s ease;
+  appearance: none;
+}
+
+.dj-filter-wrapper select option {
+  background-color: #151330; /* match select background */
+  color: #ffffff;            /* white text */
+}
+
+.dj-filter-wrapper select:hover,
+.dj-filter-wrapper select:focus {
+  border-color: #2563eb;
+  outline: none;
+  box-shadow: 0 0 5px rgba(37, 99, 235, 0.4);
+}
+
+/* ===== Cards Grid ===== */
+.dj-cards-wrapper {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 2 cards per row */
+  gap: 30px;
+  justify-items: center;
+  align-items: stretch;
+  padding: 0 10px;
+}
+
+/* ===== Card ===== */
+.dj-card {
+  background: #29214e;
+  border-radius: 15px;
+  border: 1px solid #1e40af;
+  overflow: hidden;
+  width: 100%;
+  max-width: 420px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.dj-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 15px 35px rgba(0,0,0,0.12);
+}
+
+/* ===== Image ===== */
+.dj-card-image {
+  position: relative;
+  overflow: hidden;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.dj-card-image img {
+  width: 94%;
+  height: 250px;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.dj-card:hover .dj-card-image img {
+  transform: scale(1.05);
+}
+
+/* ===== Content ===== */
+.dj-card-content {
+  padding: 18px 22px;
+  text-align: left;
+}
+
+.dj-name {
+  font-size: 1.4rem;
+  font-weight: 600;
+  margin-bottom: 4px;
+  color: #ffffff;
+}
+
+.dj-role {
+  font-size: 0.95rem;
+  color: #949ba9;
+  margin-bottom: 12px;
+}
+
+/* ===== Stats ===== */
+.dj-stats {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 12px;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.dj-rating {
+  color: #fbbf24; /* Gold color */
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.dj-events {
+  color: #8e9297;
+}
+
+/* ===== Description ===== */
+.dj-description {
+  font-size: 0.9rem;
+  color: #ffffff;
+  line-height: 1.5;
+  margin-bottom: 12px;
+}
+
+/* ===== Genres ===== */
+.dj-genres {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+
+.dj-genre-badge {
+  background: linear-gradient(135deg, #2563eb, #1e40af);
+  color: #fff;
+  padding: 4px 10px;
+  font-size: 0.8rem;
+  font-weight: 500;
+  border-radius: 8px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: default;
+}
+
+.dj-genre-badge:hover {
+  transform: scale(1.1);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+/* ===== Social Links ===== */
+.dj-social-links {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 15px;
+}
+
+.dj-social-links a {
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #374151;
+  background-color: #e5e7eb;
+  border-radius: 50%;
+  transition: all 0.3s ease;
+}
+
+.dj-social-links a:hover {
+  color: #fff;
+  background-color: #2563eb;
+  transform: scale(1.1);
+}
+
+/* ===== Book Button ===== */
+.dj-book-btn {
+  width: 100%;
+  padding: 12px 0;
+  background: linear-gradient(135deg, #2563eb, #1e40af);
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  font-weight: 600;
+  cursor: pointer;
+  font-size: 0.95rem;
+  transition: background 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.dj-book-btn:hover {
+  background: linear-gradient(135deg, #1e40af, #2563eb);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.12);
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 992px) {
+  .dj-cards-wrapper {
+    grid-template-columns: 1fr; /* 1 card per row on tablet/mobile */
+  }
+}
+
+@media (max-width: 480px) {
+  .dj-section-title {
+    font-size: 2rem;
+  }
+  .dj-card{
+    width: 90%;
+    height: 80%;
+  }
+}

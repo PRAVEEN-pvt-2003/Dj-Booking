@@ -1,0 +1,256 @@
+/* ===== DJ Section ===== */
+.djs-section {
+  padding: 80px 20px;
+  text-align: center;
+  background: linear-gradient(135deg, #0f172a, #0e0d21, #3b0764);
+}
+
+.section-title {
+  font-size: 3rem;
+  margin-bottom: 20px;
+  color: #7423b2;
+  font-weight: 800;
+}
+
+.section-subtitle {
+  margin-top: -2%;
+  margin-bottom: 4%;
+  width: 100%;
+  color: #ffffff;
+  font-weight: 300;
+}
+
+/* DJ Cards Grid */
+.djs-cards {
+  display: flex;
+  gap: 25px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+/* DJ Card */
+.dj-card {
+  background: #29214e;
+  border: 1px solid #1e40af;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  width: 250px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.3s;
+}
+
+.dj-card:hover {
+  transform: translateY(-5px);
+}
+
+/* DJ Image */
+.dj-image {
+  position: relative;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.dj-image img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+/* DJ Info Overlay */
+.dj-info {
+  position: absolute;
+  bottom: 10px;
+  left: 10px;
+  color: #ffffff;
+  text-align: left;
+  background: rgba(0,0,0,0.5);
+  padding: 5px 10px;
+  border-radius: 8px;
+}
+
+.dj-info h3 {
+  margin: 0;
+  font-size: 1.1rem;
+  color: #ffffff;
+}
+
+.dj-info p {
+  margin: 2px 0 0;
+  font-size: 0.85rem;
+}
+
+/* DJ Stats */
+.dj-stats {
+  display: flex;
+  justify-content: space-between;
+  margin: 10px 0;
+  font-weight: 500;
+  color: #c9c9ca;
+}
+
+.star-icon {
+  color: #fbbf24;
+  margin-right: 5px;
+}
+
+/* DJ Description */
+.dj-description {
+  font-size: 0.85rem;
+  color: #ffffff;
+  margin-bottom: 10px;
+}
+
+/* DJ Badges */
+.dj-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 15px;
+}
+
+.badge {
+  background: #373371;
+  color: #ffffff;
+  font-size: 0.7rem;
+  padding: 5px 10px;
+  border-radius: 20px;
+}
+
+/* DJ Button */
+.dj-button {
+  background: linear-gradient(135deg, #8f3bfc, #a144de, #923bd5);
+  color: #ffffff;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.3s;
+}
+
+.dj-button:hover {
+  background: linear-gradient(135deg, #b53baa, #3f38ba, #742daa);
+  transform: translateY(-2px);
+}
+
+/* View All Button */
+.view-all {
+  margin-top: 40px;
+}
+
+.view-all-button {
+  background: #391d64;
+  border: 1px solid #b39ec3;
+  text-decoration: none;
+  color: #ffffff;
+  padding: 12px 30px;
+  font-size: 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.view-all-button:hover {
+  background: #c44ebe;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 1024px) {
+  .djs-cards {
+    gap: 20px;
+  }
+
+  .dj-card {
+    width: 220px;
+    padding: 18px;
+  }
+
+  .dj-image img {
+    height: 180px;
+  }
+
+  .dj-info h3 {
+    font-size: 1rem;
+  }
+
+  .dj-info p {
+    font-size: 0.8rem;
+  }
+
+  .dj-description {
+    font-size: 0.8rem;
+  }
+
+  .badge {
+    font-size: 0.65rem;
+    padding: 4px 8px;
+  }
+}
+
+@media (max-width: 768px) {
+  .djs-section {
+    /* padding: 60px 15px; */
+    width: 110%;
+  }
+
+  .section-title {
+    font-size: 2.2rem;
+  }
+
+  .section-subtitle {
+    font-size: 0.9rem;
+    margin-bottom: 30px;
+  }
+
+  .dj-card {
+    width: 100%;
+    max-width: 300px;
+    margin: 0 auto;
+  }
+
+  .dj-image img {
+    height: 200px;
+  }
+
+  .dj-description {
+    font-size: 0.85rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .section-title {
+    font-size: 1.8rem;
+  }
+
+  .section-subtitle {
+    font-size: 0.8rem;
+  }
+
+  .dj-image img {
+    height: 230px;
+  }
+
+  .dj-info h3 {
+    font-size: 0.95rem;
+  }
+
+  .dj-info p {
+    font-size: 0.75rem;
+  }
+
+  .dj-description {
+    font-size: 0.75rem;
+  }
+
+  .badge {
+    font-size: 0.6rem;
+    padding: 3px 6px;
+  }
+
+  .dj-button {
+    font-size: 0.9rem;
+    padding: 8px;
+  }
+}

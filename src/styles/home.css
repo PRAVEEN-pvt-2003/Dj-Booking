@@ -1,0 +1,228 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:wght@300;400;500;600;700;800;900&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Section Base */
+.home-section {
+  min-height: 100vh;
+  padding: 120px 20px 60px;
+  background: linear-gradient(135deg, #0f172a, #0e0d21, #3b0764);
+  color: #fff;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Logo */
+.home-logo img {
+  width: 180px;
+  height: 200px;
+  margin-bottom: 20px;
+  object-fit: contain;
+}
+
+/* Title */
+.home-title {
+  font-size: 3rem;
+  font-weight: 700;
+  color: #93c5fd;
+  margin-bottom: 15px;
+}
+
+/* Subtext */
+.home-subtext {
+  max-width: 700px;
+  font-size: 1.2rem;
+  color: #d1d5db;
+  margin-bottom: 30px;
+  line-height: 1.6;
+}
+
+/* Buttons */
+.home-buttons {
+  display: flex;
+  gap: 55px;
+  margin-bottom: 50px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 20px;
+  background-color: #1e40af;
+  color: #fff;
+  font-family: 'Poppins', sans-serif;
+  font-size: 1rem;
+  font-weight: 500;
+  text-decoration: none;
+  border-radius: 6px;
+  transition: background 0.3s ease;
+}
+
+.btn-primary:hover {
+  background-color: #2563eb;
+}
+
+.btn-primary img {
+  width: 20px;
+  height: 20px;
+  object-fit: contain;
+  display: inline-block;
+  filter: brightness(0) invert(1);
+}
+
+.btn-secondary {
+  background: #1e293b;
+  border: 1px solid #6366f1;
+  padding: 12px 24px;
+  border-radius: 8px;
+  color: #fff;
+  font-weight: 600;
+  text-decoration: none;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.btn-secondary:hover {
+  transform: translateY(-3px);
+  opacity: 0.9;
+}
+
+/* Stats */
+.home-stats {
+  display: flex;
+  gap: 50px;
+  margin-top: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+}
+
+.home-stats h3 {
+  font-size: 2rem;
+  color: #60a5fa;
+  margin-bottom: 5px;
+}
+
+.home-stats p {
+  font-size: 0.95rem;
+  color: #d1d5db;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 1024px) {
+  .home-title {
+    font-size: 2.5rem;
+  }
+
+  .home-subtext {
+    font-size: 1.1rem;
+    max-width: 600px;
+  }
+
+  .home-buttons {
+    gap: 30px;
+  }
+
+  .btn-primary {
+    font-size: 0.95rem;
+    padding: 8px 18px;
+  }
+
+  .btn-secondary {
+    padding: 10px 20px;
+    font-size: 0.95rem;
+  }
+
+  .home-stats h3 {
+    font-size: 1.8rem;
+  }
+
+  .home-stats p {
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .home-section {
+    /* padding: 100px 15px 50px; */
+    width: 110%;
+  }
+
+  .home-logo img {
+    width: 150px;
+    height: 170px;
+  }
+
+  .home-title {
+    font-size: 2.2rem;
+  }
+
+  .home-subtext {
+    font-size: 1rem;
+    max-width: 90%;
+  }
+
+  .home-buttons {
+    gap: 20px;
+    flex-direction: row;
+  }
+
+  .btn-primary, .btn-secondary {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .home-stats {
+    gap: 25px;
+    flex-direction: row;
+  }
+
+  .home-stats h3 {
+    font-size: 1.6rem;
+  }
+
+  .home-stats p {
+    font-size: 0.85rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .home-logo img {
+    width: 120px;
+    height: 140px;
+  }
+
+  .home-title {
+    font-size: 1.8rem;
+  }
+
+  .home-subtext {
+    font-size: 0.9rem;
+  }
+
+  .home-buttons {
+    gap: 15px;
+  }
+
+  .btn-primary, .btn-secondary {
+    font-size: 0.9rem;
+    padding: 8px 15px;
+  }
+
+  .home-stats h3 {
+    font-size: 1.4rem;
+  }
+
+  .home-stats p {
+    font-size: 0.8rem;
+  }
+}
